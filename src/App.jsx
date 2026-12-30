@@ -30,9 +30,9 @@ function App() {
   return (
     <div className='mb-30' >
       <div>
-        <h1 className='flex ml-15 pt-10 text-5xl font-semibold '>ART GALLERY</h1>
+        <h1 className='flex ml-15 pt-10 text-2xl sm:text-5xl font-semibold '>ART GALLERY</h1>
       </div>
-     <div className=' m-10 columns-1 sm:columns-2 md:columns-3 lg:columns-4 xl:columns-5 gap-4 p-6 '>
+     <div className=' m-4 sm:10 columns-3 sm:columns-2 md:columns-3 lg:columns-4 xl:columns-5 gap-4 p-6 '>
         {printUserData}
      </div>
      <div className='flex justify-center items-center gap-5'>
@@ -42,7 +42,7 @@ function App() {
             setnext(next-1)
           }
         }}
-       className='flex px-3 py-1  bg-amber-500 text-black font-bold-200 rounded-2xl '>
+       className='flex px-3 py-1 transition-transform duration-150 active:scale-95 bg-amber-500 text-black font-bold-200 rounded-2xl '>
         <span><ChevronLeft color="#000000" /></span> Prev
       </button>
       <h1>{next}</h1>
@@ -50,7 +50,7 @@ function App() {
         onClick={()=>{
           setnext(next+1)
         }}
-       className='flex px-3 py-1 bg-amber-500 text-black font-bold-200 rounded-2xl'>
+       className='flex px-3 py-1 bg-amber-500 transition-transform duration-150 active:scale-95 text-black font-bold-200 rounded-2xl'>
         Next <span><ChevronRight color="#000000" /></span>
       </button>
      </div>
